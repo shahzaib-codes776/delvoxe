@@ -1,0 +1,2021 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DelVoxe — Digital Agency</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- PRELOADER -->
+    <div class="preloader" id="preloader">
+      <div class="preloader-logo">DelVoxe</div>
+      <div class="preloader-bar"></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo" onclick="navigateTo('home')">
+          Del<span>Voxe</span>
+        </div>
+        <div class="nav-links">
+          <div
+            class="nav-link active"
+            data-page="home"
+            onclick="navigateTo('home')"
+          >
+            Home
+          </div>
+          <div class="nav-link" data-page="about" onclick="navigateTo('about')">
+            About
+          </div>
+          <div
+            class="nav-link"
+            data-page="services"
+            onclick="navigateTo('services')"
+          >
+            Services
+          </div>
+          <div
+            class="nav-link"
+            data-page="portfolio"
+            onclick="navigateTo('portfolio')"
+          >
+            Portfolio
+          </div>
+          <div
+            class="nav-link"
+            data-page="contact"
+            onclick="navigateTo('contact')"
+          >
+            Contact
+          </div>
+        </div>
+        <button class="nav-cta" onclick="navigateTo('contact')">
+          Get a Quote
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+      <div
+        class="nav-link active"
+        data-page="home"
+        onclick="
+          navigateTo('home');
+          closeMobileMenu();
+        "
+      >
+        Home
+      </div>
+      <div
+        class="nav-link"
+        data-page="about"
+        onclick="
+          navigateTo('about');
+          closeMobileMenu();
+        "
+      >
+        About Us
+      </div>
+      <div
+        class="nav-link"
+        data-page="services"
+        onclick="
+          navigateTo('services');
+          closeMobileMenu();
+        "
+      >
+        Services
+      </div>
+      <div
+        class="nav-link"
+        data-page="portfolio"
+        onclick="
+          navigateTo('portfolio');
+          closeMobileMenu();
+        "
+      >
+        Portfolio
+      </div>
+      <div
+        class="nav-link"
+        data-page="contact"
+        onclick="
+          navigateTo('contact');
+          closeMobileMenu();
+        "
+      >
+        Contact Us
+      </div>
+      <div
+        class="nav-link"
+        data-page="privacy"
+        onclick="
+          navigateTo('privacy');
+          closeMobileMenu();
+        "
+      >
+        Privacy Policy
+      </div>
+    </div>
+
+    <!-- ==================== HOME PAGE ==================== -->
+    <div class="page active visible" id="page-home">
+      <section class="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="glow-orb hero-glow-1"></div>
+        <div class="glow-orb hero-glow-2"></div>
+        <div class="hero-visual">
+          <div class="hero-ring hero-ring-1">
+            <div class="hero-ring-dot"></div>
+          </div>
+          <div class="hero-ring hero-ring-2">
+            <div class="hero-ring-dot"></div>
+          </div>
+          <div class="hero-ring hero-ring-3">
+            <div class="hero-ring-dot"></div>
+          </div>
+        </div>
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-badge reveal">
+              <div class="pulse"></div>
+              Helping businesses grow online since 2023
+            </div>
+            <h1 class="reveal reveal-delay-1">
+              We Design, Build &<br /><span class="gradient">Grow</span> Your
+              Business Online
+            </h1>
+            <p class="reveal reveal-delay-2">
+              DelVoxe is a full-service digital agency. We build high-converting
+              websites, create compelling brands, rank you on Google, and fill
+              your pipeline with qualified leads — all under one roof.
+            </p>
+            <div class="hero-buttons reveal reveal-delay-3">
+              <button class="btn btn-primary" onclick="navigateTo('contact')">
+                Start a Project <i class="fa-solid fa-arrow-right"></i>
+              </button>
+              <button class="btn btn-outline" onclick="navigateTo('portfolio')">
+                See Our Work <i class="fa-solid fa-play"></i>
+              </button>
+            </div>
+            <div class="hero-stats reveal reveal-delay-4">
+              <div class="hero-stat">
+                <h3><span class="counter" data-target="10">0</span>+</h3>
+                <p>Projects Delivered</p>
+              </div>
+              <div class="hero-stat">
+                <h3><span class="counter" data-target="8">0</span>+</h3>
+                <p>Happy Clients</p>
+              </div>
+              <div class="hero-stat">
+                <h3><span class="counter" data-target="3+">0</span>+</h3>
+                <p>Years Experience</p>
+              </div>
+              <div class="hero-stat">
+                <h3><span class="counter" data-target="96">0</span>%</h3>
+                <p>Client Satisfaction</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Overview -->
+      <section class="section">
+        <div class="container">
+          <div class="text-center reveal" style="margin-bottom: 3rem">
+            <div class="section-label">
+              <i class="fa-solid fa-diamond"></i> What We Do
+            </div>
+            <h2 class="section-title">
+              Comprehensive Digital <span class="gradient">Services</span>
+            </h2>
+            <p class="section-desc mx-auto">
+              Everything your business needs to grow online — strategy, design,
+              development, and marketing.
+            </p>
+          </div>
+          <div class="services-grid-home">
+            <div
+              class="service-card-sm reveal reveal-delay-1"
+              onclick="window.location.href = 'services/web-development.html'"
+            >
+              <div class="icon"><i class="fa-solid fa-code"></i></div>
+              <h4>Web Development</h4>
+              <p>Fast, modern websites & web apps</p>
+            </div>
+            <div
+              class="service-card-sm reveal reveal-delay-2"
+              onclick="window.location.href = 'services/ui-ux-design.html'"
+            >
+              <div class="icon"><i class="fa-solid fa-pen-ruler"></i></div>
+              <h4>UI/UX Design</h4>
+              <p>User-friendly interfaces that convert</p>
+            </div>
+            <div
+              class="service-card-sm reveal reveal-delay-3"
+              onclick="window.location.href = 'services/graphic-design.html'"
+            >
+              <div class="icon"><i class="fa-solid fa-palette"></i></div>
+              <h4>Graphic Design</h4>
+              <p>Logos, branding & creative visuals</p>
+            </div>
+            <div
+              class="service-card-sm reveal reveal-delay-4"
+              onclick="window.location.href = 'services/seo.html'"
+            >
+              <div class="icon">
+                <i class="fa-solid fa-magnifying-glass-chart"></i>
+              </div>
+              <h4>SEO</h4>
+              <p>Rank higher, get more organic traffic</p>
+            </div>
+            <div
+              class="service-card-sm reveal reveal-delay-5"
+              onclick="window.location.href = 'services/digital-marketing.html'"
+            >
+              <div class="icon"><i class="fa-solid fa-bullhorn"></i></div>
+              <h4>Digital Marketing</h4>
+              <p>Social media, PPC & content strategy</p>
+            </div>
+            <div
+              class="service-card-sm reveal reveal-delay-1"
+              onclick="window.location.href = 'services/gtm-strategy.html'"
+            >
+              <div class="icon"><i class="fa-solid fa-rocket"></i></div>
+              <h4>GTM Strategy</h4>
+              <p>Launch plans that drive fast growth</p>
+            </div>
+            <div
+              class="service-card-sm reveal reveal-delay-2"
+              onclick="window.location.href = 'services/lead-generation.html'"
+            >
+              <div class="icon"><i class="fa-solid fa-bullseye"></i></div>
+              <h4>Lead Generation</h4>
+              <p>Qualified prospects delivered to you</p>
+            </div>
+            <div
+              class="service-card-sm reveal reveal-delay-3"
+              onclick="window.location.href = 'services/cold-email.html'"
+            >
+              <div class="icon">
+                <i class="fa-solid fa-envelope-open-text"></i>
+              </div>
+              <h4>Cold Outreach</h4>
+              <p>Email & SMS campaigns that book meetings</p>
+            </div>
+            <div
+              class="service-card-sm reveal reveal-delay-4"
+              onclick="window.location.href = 'services/linkedin-outreach.html'"
+            >
+              <div class="icon"><i class="fa-brands fa-linkedin"></i></div>
+              <h4>LinkedIn Outreach</h4>
+              <p>B2B prospecting on LinkedIn</p>
+            </div>
+            <div
+              class="service-card-sm reveal reveal-delay-5"
+              onclick="window.location.href = 'services/ai-automation.html'"
+            >
+              <div class="icon"><i class="fa-solid fa-robot"></i></div>
+              <h4>AI Automation</h4>
+              <p>Smart workflows that save time & scale</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Preview -->
+      <section class="section" style="background: var(--surface)">
+        <div class="container">
+          <div class="about-preview-grid">
+            <div class="about-image-wrap reveal">
+              <img
+                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80"
+                alt="DelVoxe Team at Work"
+              />
+              <div class="about-image-overlay"></div>
+            </div>
+            <div>
+              <div class="section-label reveal">
+                <i class="fa-solid fa-diamond"></i> Who We Are
+              </div>
+              <h2 class="section-title reveal reveal-delay-1">
+                A Small Team With <span class="gradient">Big Capabilities</span>
+              </h2>
+              <p
+                class="section-desc reveal reveal-delay-2"
+                style="margin-bottom: 2rem"
+              >
+                DelVoxe started with a simple belief — small and growing
+                businesses deserve the same quality of digital work that big
+                brands get. We're a lean, focused team of designers, developers,
+                and marketers who care deeply about the results we deliver.
+              </p>
+              <div class="reveal reveal-delay-3">
+                <div class="about-feature">
+                  <div class="about-feature-icon">
+                    <i class="fa-solid fa-bolt"></i>
+                  </div>
+                  <div>
+                    <h4>Fast Turnaround</h4>
+                    <p>We move quickly without cutting corners on quality</p>
+                  </div>
+                </div>
+                <div class="about-feature">
+                  <div class="about-feature-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                  </div>
+                  <div>
+                    <h4>Transparent Process</h4>
+                    <p>You always know what we're working on and why</p>
+                  </div>
+                </div>
+                <div class="about-feature">
+                  <div class="about-feature-icon">
+                    <i class="fa-solid fa-headset"></i>
+                  </div>
+                  <div>
+                    <h4>Always Reachable</h4>
+                    <p>Direct communication — no middlemen, no delays</p>
+                  </div>
+                </div>
+              </div>
+              <button
+                class="btn btn-outline btn-sm reveal reveal-delay-4"
+                style="margin-top: 1.5rem"
+                onclick="navigateTo('about')"
+              >
+                Learn More About Us <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Portfolio -->
+      <!-- Featured Portfolio -->
+      <section class="section">
+        <div class="container">
+          <div class="text-center reveal" style="margin-bottom: 3rem">
+            <div class="section-label">
+              <i class="fa-solid fa-diamond"></i> Our Work
+            </div>
+            <h2 class="section-title">
+              Featured <span class="gradient">Projects</span>
+            </h2>
+            <p class="section-desc mx-auto">
+              A selection of projects we're proud to have delivered.
+            </p>
+          </div>
+          <div class="portfolio-grid">
+            <div
+              class="portfolio-card reveal reveal-delay-1"
+              onclick="window.location.href = 'projects/clayhandi.html'"
+            >
+              <img
+                src="images/clayhandilogo.webp"
+                alt="Clay Handi - Marketing & SEO"
+                style="background-color: antiquewhite"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-tag">Marketing & SEO</div>
+                <h3>Clay Handi</h3>
+                <p>Overall digital marketing with SEO for restaurant brand</p>
+              </div>
+              <div class="portfolio-arrow">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </div>
+            </div>
+            <div
+              class="portfolio-card reveal reveal-delay-2"
+              onclick="window.location.href = 'projects/remithome.html'"
+            >
+              <img
+                src="images/remithomeslogo.png"
+                alt="RemitHome - Lead Gen & Marketing"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-tag">Lead Generation</div>
+                <h3>RemitHome</h3>
+                <p>
+                  Lead generation + overall marketing for remittance platform
+                </p>
+              </div>
+              <div class="portfolio-arrow">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </div>
+            </div>
+            <div
+              class="portfolio-card reveal reveal-delay-3"
+              onclick="window.location.href = 'projects/wildwings.html'"
+            >
+              <img src="images/wildwings2.jpeg" alt="Wild Wings - Marketing" />
+              <div class="portfolio-overlay">
+                <div class="portfolio-tag">Digital Marketing</div>
+                <h3>Wild Wings</h3>
+                <p>Overall marketing for food ordering platform (Arabic)</p>
+              </div>
+              <div class="portfolio-arrow">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </div>
+            </div>
+          </div>
+          <div class="text-center reveal" style="margin-top: 2.5rem">
+            <button class="btn btn-outline" onclick="navigateTo('portfolio')">
+              View All Projects <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- <section class="section">
+        <div class="container">
+          <div class="text-center reveal" style="margin-bottom: 3rem">
+            <div class="section-label">
+              <i class="fa-solid fa-diamond"></i> Our Work
+            </div>
+            <h2 class="section-title">
+              Featured <span class="gradient">Projects</span>
+            </h2>
+            <p class="section-desc mx-auto">
+              A selection of projects we're proud to have delivered.
+            </p>
+          </div>
+          <div class="portfolio-grid">
+            <div
+              class="portfolio-card reveal reveal-delay-1"
+              onclick="window.location.href = 'projects/orbitdesk.html'"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80"
+                alt="OrbitDesk CRM"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-tag">Web Development</div>
+                <h3>OrbitDesk CRM</h3>
+                <p>Custom CRM web app built for a logistics company in Dubai</p>
+              </div>
+              <div class="portfolio-arrow">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </div>
+            </div>
+            <div
+              class="portfolio-card reveal reveal-delay-2"
+              onclick="window.location.href = 'projects/brandforge.html'"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80"
+                alt="BrandForge Identity"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-tag">Branding & Design</div>
+                <h3>BrandForge Identity</h3>
+                <p>Full brand identity system for a UK-based consulting firm</p>
+              </div>
+              <div class="portfolio-arrow">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </div>
+            </div>
+            <div
+              class="portfolio-card reveal reveal-delay-3"
+              onclick="window.location.href = 'projects/clinicpro.html'"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&q=80"
+                alt="ClinicPro SEO"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-tag">SEO & Digital Marketing</div>
+                <h3>ClinicPro SEO Campaign</h3>
+                <p>Took a private clinic from page 4 to page 1 in 3 months</p>
+              </div>
+              <div class="portfolio-arrow">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </div>
+            </div>
+          </div>
+          <div class="text-center reveal" style="margin-top: 2.5rem">
+            <button class="btn btn-outline" onclick="navigateTo('portfolio')">
+              View All Projects <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </section> -->
+
+      <!-- Testimonials 
+      <section class="section" style="background: var(--surface)">
+        <div class="container">
+          <div class="text-center reveal" style="margin-bottom: 3rem">
+            <div class="section-label">
+              <i class="fa-solid fa-diamond"></i> Testimonials
+            </div>
+            <h2 class="section-title">
+              What Our Clients <span class="gradient">Say</span>
+            </h2>
+          </div>
+          <div class="testimonials-wrap reveal">
+            <div class="testimonials-track" id="testimonialTrack">
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars">
+                    <i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i>
+                  </div>
+                  <p class="testimonial-text">
+                    "DelVoxe redesigned our website and within 6 weeks our
+                    inquiry rate doubled. Clean, fast, and exactly what we asked
+                    for. The team communicated well throughout the whole
+                    project."
+                  </p>
+                  <div class="testimonial-author">
+                    <img
+                      src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80"
+                      alt="Omar Khalid"
+                    />
+                    <h4>Omar Khalid</h4>
+                    <p>Director, Khalid Logistics — Dubai, UAE</p>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars">
+                    <i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i>
+                  </div>
+                  <p class="testimonial-text">
+                    "Our Google rankings improved dramatically after working
+                    with DelVoxe. We went from barely being found online to
+                    ranking on page 1 for our main keywords. Highly recommend."
+                  </p>
+                  <div class="testimonial-author">
+                    <img
+                      src="https://images.unsplash.com/photo-1494790108755-2616b612b1ab?w=100&q=80"
+                      alt="Fatima Al-Rashid"
+                    />
+                    <h4>Fatima Al-Rashid</h4>
+                    <p>Owner, Wellness Clinic — Riyadh, Saudi Arabia</p>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars">
+                    <i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i>
+                  </div>
+                  <p class="testimonial-text">
+                    "The branding package was spot on. DelVoxe understood our
+                    vision immediately and delivered a logo and brand identity
+                    we're genuinely proud of. Professional, creative, and on
+                    time."
+                  </p>
+                  <div class="testimonial-author">
+                    <img
+                      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80"
+                      alt="James Harper"
+                    />
+                    <h4>James Harper</h4>
+                    <p>Founder, Harper Consulting — London, UK</p>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars">
+                    <i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i>
+                  </div>
+                  <p class="testimonial-text">
+                    "Their cold email campaign booked us 18 qualified sales
+                    calls in the first month. The outreach copy was sharp and
+                    the targeting was precise. Great ROI."
+                  </p>
+                  <div class="testimonial-author">
+                    <img
+                      src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80"
+                      alt="Arjun Mehta"
+                    />
+                    <h4>Arjun Mehta</h4>
+                    <p>CEO, SoftEdge Solutions — Bangalore, India</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-nav" id="testimonialNav"></div>
+          </div>
+        </div>
+      </section>
+    -->
+
+      <!-- Stats -->
+      <section class="stats-section">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat-item reveal">
+              <h3><span class="counter" data-target="10">0</span>+</h3>
+              <p>Projects Delivered</p>
+            </div>
+            <div class="stat-item reveal reveal-delay-1">
+              <h3><span class="counter" data-target="8">0</span>+</h3>
+              <p>Happy Clients</p>
+            </div>
+            <div class="stat-item reveal reveal-delay-2">
+              <h3><span class="counter" data-target="7">0</span></h3>
+              <p>Industries Served</p>
+            </div>
+            <div class="stat-item reveal reveal-delay-3">
+              <h3><span class="counter" data-target="96">0</span>%</h3>
+              <p>Client Satisfaction</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta-section">
+        <div class="glow-orb cta-glow"></div>
+        <div class="container">
+          <h2 class="reveal">
+            Ready to Grow Your <span class="gradient">Business Online</span>?
+          </h2>
+          <p class="reveal reveal-delay-1">
+            Tell us about your project. We'll get back to you within 24 hours
+            with a clear plan.
+          </p>
+          <div class="cta-buttons reveal reveal-delay-2">
+            <button class="btn btn-primary" onclick="navigateTo('contact')">
+              Get a Free Quote <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="btn btn-outline" onclick="navigateTo('portfolio')">
+              View Our Work <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== ABOUT PAGE ==================== -->
+    <div class="page" id="page-about">
+      <section class="page-hero">
+        <div class="glow-orb" style="width: 600px; height: 600px"></div>
+        <div class="container" style="position: relative; z-index: 2">
+          <div class="section-label reveal">
+            <i class="fa-solid fa-diamond"></i> About Us
+          </div>
+          <h1
+            class="section-title reveal reveal-delay-1"
+            style="max-width: 700px; margin: 0 auto"
+          >
+            A Digital Agency That
+            <span class="gradient">Actually Delivers</span>
+          </h1>
+          <p
+            class="section-desc mx-auto reveal reveal-delay-2"
+            style="text-align: center"
+          >
+            We're a lean team of specialists who care more about your results
+            than looking impressive on paper.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="about-mission-grid">
+            <div class="card mission-card blue reveal">
+              <div class="icon-wrap">
+                <i class="fa-solid fa-crosshairs"></i>
+              </div>
+              <h3
+                style="
+                  font-size: 1.25rem;
+                  font-weight: 600;
+                  margin-bottom: 0.75rem;
+                "
+              >
+                Our Mission
+              </h3>
+              <p
+                style="
+                  font-size: 0.9rem;
+                  color: var(--text-secondary);
+                  line-height: 1.8;
+                "
+              >
+                To help businesses — especially small and growing ones — compete
+                online with the same quality of digital work that large brands
+                enjoy. We make great design, smart marketing, and real growth
+                accessible and affordable.
+              </p>
+            </div>
+            <div class="card mission-card violet reveal reveal-delay-1">
+              <div class="icon-wrap"><i class="fa-solid fa-eye"></i></div>
+              <h3
+                style="
+                  font-size: 1.25rem;
+                  font-weight: 600;
+                  margin-bottom: 0.75rem;
+                "
+              >
+                Our Vision
+              </h3>
+              <p
+                style="
+                  font-size: 0.9rem;
+                  color: var(--text-secondary);
+                  line-height: 1.8;
+                "
+              >
+                To become the go-to digital partner for businesses across the
+                UK, UAE, and beyond — known not just for the work we do, but for
+                the relationships we build and the growth we create for every
+                client we work with.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="background: var(--surface)">
+        <div class="container">
+          <div class="text-center reveal" style="margin-bottom: 3rem">
+            <div class="section-label">
+              <i class="fa-solid fa-diamond"></i> Our Values
+            </div>
+            <h2 class="section-title">
+              The Principles That <span class="gradient">Guide Us</span>
+            </h2>
+          </div>
+          <div class="values-grid">
+            <div class="card value-card reveal">
+              <div class="icon"><i class="fa-solid fa-gem"></i></div>
+              <h4>Quality First</h4>
+              <p>We never ship work we aren't proud of</p>
+            </div>
+            <div class="card value-card reveal reveal-delay-1">
+              <div class="icon"><i class="fa-solid fa-handshake"></i></div>
+              <h4>Honesty</h4>
+              <p>We tell you what you need to hear, not just what you want</p>
+            </div>
+            <div class="card value-card reveal reveal-delay-2">
+              <div class="icon"><i class="fa-solid fa-lightbulb"></i></div>
+              <h4>Creativity</h4>
+              <p>Every project gets a fresh, thoughtful approach</p>
+            </div>
+            <div class="card value-card reveal reveal-delay-3">
+              <div class="icon"><i class="fa-solid fa-clock"></i></div>
+              <h4>Reliability</h4>
+              <p>We deliver on time, every time — no excuses</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- <section class="section">
+        <div class="container">
+          <div class="text-center reveal" style="margin-bottom: 3rem">
+            <div class="section-label">
+              <i class="fa-solid fa-diamond"></i> Our Team
+            </div>
+            <h2 class="section-title">
+              The People <span class="gradient">Behind DelVoxe</span>
+            </h2>
+            <p class="section-desc mx-auto">
+              Small team. Big skills. Fully dedicated to your project.
+            </p>
+          </div>
+          <div class="team-grid">
+            <div class="team-card reveal">
+              <div class="team-img">
+                <img
+                  src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=80"
+                  alt="Zain Ahmed"
+                />
+                <div class="team-social">
+                  <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                  <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+              </div>
+              <div class="team-info">
+                <h4>Zain Ahmed</h4>
+                <p>Founder & Lead Developer</p>
+              </div>
+            </div>
+            <div class="team-card reveal reveal-delay-1">
+              <div class="team-img">
+                <img
+                  src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&q=80"
+                  alt="Sara Malik"
+                />
+                <div class="team-social">
+                  <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                  <a href="#"><i class="fa-brands fa-dribbble"></i></a>
+                </div>
+              </div>
+              <div class="team-info">
+                <h4>Sara Malik</h4>
+                <p>Head of Design</p>
+              </div>
+            </div>
+            <div class="team-card reveal reveal-delay-2">
+              <div class="team-img">
+                <img
+                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80"
+                  alt="Hassan Raza"
+                />
+                <div class="team-social">
+                  <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                  <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+              </div>
+              <div class="team-info">
+                <h4>Hassan Raza</h4>
+                <p>SEO & Marketing Lead</p>
+              </div>
+            </div>
+            <div class="team-card reveal reveal-delay-3">
+              <div class="team-img">
+                <img
+                  src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80"
+                  alt="Nadia Khan"
+                />
+                <div class="team-social">
+                  <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                  <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+              </div>
+              <div class="team-info">
+                <h4>Nadia Khan</h4>
+                <p>Outreach & Growth Strategist</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <section class="cta-section" style="background: var(--surface)">
+        <div class="glow-orb cta-glow"></div>
+        <div class="container">
+          <h2 class="reveal">Ready to Work Together?</h2>
+          <p class="reveal reveal-delay-1">
+            Let's talk about your project and figure out the best way we can
+            help.
+          </p>
+          <div class="cta-buttons reveal reveal-delay-2">
+            <button class="btn btn-primary" onclick="navigateTo('contact')">
+              Get in Touch <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== SERVICES PAGE ==================== -->
+    <div class="page" id="page-services">
+      <section class="page-hero">
+        <div class="glow-orb" style="width: 600px; height: 600px"></div>
+        <div class="container" style="position: relative; z-index: 2">
+          <div class="section-label reveal">
+            <i class="fa-solid fa-diamond"></i> Services
+          </div>
+          <h1
+            class="section-title reveal reveal-delay-1"
+            style="max-width: 700px; margin: 0 auto"
+          >
+            Everything You Need to <span class="gradient">Win Online</span>
+          </h1>
+          <p
+            class="section-desc mx-auto reveal reveal-delay-2"
+            style="text-align: center"
+          >
+            From building your digital presence to growing it — we handle every
+            piece.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="services-detail-grid">
+            <div
+              class="card service-detail-card reveal"
+              onclick="window.location.href = 'services/web-development.html'"
+            >
+              <div class="icon-lg"><i class="fa-solid fa-code"></i></div>
+              <h3>Web Development</h3>
+              <p>
+                We build custom websites and web applications that are fast,
+                secure, and built to convert. Whether you need a landing page, a
+                company website, or a full web app — we deliver clean, scalable
+                code with a design that reflects your brand.
+              </p>
+              <div class="service-features">
+                <span class="service-feature-tag">WordPress / Custom CMS</span>
+                <span class="service-feature-tag">React / Next.js</span>
+                <span class="service-feature-tag"
+                  >E-Commerce (Shopify / WooCommerce)</span
+                >
+                <span class="service-feature-tag">Landing Pages</span>
+              </div>
+            </div>
+
+            <div
+              class="card service-detail-card reveal reveal-delay-1"
+              onclick="window.location.href = 'services/ui-ux-design.html'"
+            >
+              <div class="icon-lg"><i class="fa-solid fa-pen-ruler"></i></div>
+              <h3>UI/UX Design</h3>
+              <p>
+                Good design isn't just about looks — it's about how things work.
+                We design interfaces that are intuitive, visually strong, and
+                built around your users. From wireframes to final Figma files
+                ready for development.
+              </p>
+              <div class="service-features">
+                <span class="service-feature-tag">User Research</span>
+                <span class="service-feature-tag">Wireframing</span>
+                <span class="service-feature-tag">Figma Prototyping</span>
+                <span class="service-feature-tag">Design Systems</span>
+              </div>
+            </div>
+
+            <div
+              class="card service-detail-card reveal"
+              onclick="window.location.href = 'services/graphic-design.html'"
+            >
+              <div class="icon-lg"><i class="fa-solid fa-palette"></i></div>
+              <h3>Graphic Design & Branding</h3>
+              <p>
+                Your brand is the first thing people see. We create logos, brand
+                identities, social media visuals, and marketing materials that
+                make you look professional and memorable — from day one.
+              </p>
+              <div class="service-features">
+                <span class="service-feature-tag">Logo Design</span>
+                <span class="service-feature-tag"
+                  >Brand Identity & Guidelines</span
+                >
+                <span class="service-feature-tag">Social Media Graphics</span>
+                <span class="service-feature-tag"
+                  >Print & Digital Collateral</span
+                >
+              </div>
+            </div>
+
+            <div
+              class="card service-detail-card reveal reveal-delay-1"
+              onclick="window.location.href = 'services/seo.html'"
+            >
+              <div class="icon-lg">
+                <i class="fa-solid fa-magnifying-glass-chart"></i>
+              </div>
+              <h3>SEO Optimization</h3>
+              <p>
+                We help your business rank higher on Google so customers find
+                you first. Our SEO work covers everything from technical fixes
+                to content strategy and link building — no black hat tricks,
+                just what works long-term.
+              </p>
+              <div class="service-features">
+                <span class="service-feature-tag">Technical SEO Audit</span>
+                <span class="service-feature-tag">On-Page Optimization</span>
+                <span class="service-feature-tag">Content Strategy</span>
+                <span class="service-feature-tag">Link Building</span>
+              </div>
+            </div>
+
+            <div
+              class="card service-detail-card reveal"
+              onclick="window.location.href = 'services/digital-marketing.html'"
+            >
+              <div class="icon-lg"><i class="fa-solid fa-bullhorn"></i></div>
+              <h3>Digital Marketing & SMM</h3>
+              <p>
+                We manage your social media presence, run paid ad campaigns, and
+                create content that attracts your ideal audience. Every campaign
+                is tracked, measured, and optimized for the best possible
+                return.
+              </p>
+              <div class="service-features">
+                <span class="service-feature-tag">Social Media Management</span>
+                <span class="service-feature-tag">Meta & Google Ads</span>
+                <span class="service-feature-tag">Content Creation</span>
+                <span class="service-feature-tag">Campaign Analytics</span>
+              </div>
+            </div>
+
+            <div
+              class="card service-detail-card reveal reveal-delay-1"
+              onclick="window.location.href = 'services/gtm-strategy.html'"
+            >
+              <div class="icon-lg"><i class="fa-solid fa-rocket"></i></div>
+              <h3>GTM Strategy</h3>
+              <p>
+                Launching something new? We build go-to-market strategies that
+                define your audience, sharpen your message, and map out exactly
+                how to reach the right people from day one — so your launch
+                actually lands.
+              </p>
+              <div class="service-features">
+                <span class="service-feature-tag">ICP & Market Research</span>
+                <span class="service-feature-tag">Positioning & Messaging</span>
+                <span class="service-feature-tag">Channel Strategy</span>
+                <span class="service-feature-tag">Launch Roadmap</span>
+              </div>
+            </div>
+
+            <div
+              class="card service-detail-card reveal"
+              onclick="window.location.href = 'services/lead-generation.html'"
+            >
+              <div class="icon-lg"><i class="fa-solid fa-bullseye"></i></div>
+              <h3>Lead Generation & Business Development</h3>
+              <p>
+                We build systems that consistently bring qualified leads into
+                your pipeline. From identifying the right prospects to nurturing
+                them toward a conversation — everything is tracked and optimized
+                for results.
+              </p>
+              <div class="service-features">
+                <span class="service-feature-tag">Prospect List Building</span>
+                <span class="service-feature-tag">Lead Qualification</span>
+                <span class="service-feature-tag">Pipeline Management</span>
+                <span class="service-feature-tag">CRM Setup & Integration</span>
+              </div>
+            </div>
+
+            <div
+              class="card service-detail-card reveal reveal-delay-1"
+              onclick="window.location.href = 'services/cold-email.html'"
+            >
+              <div class="icon-lg">
+                <i class="fa-solid fa-envelope-open-text"></i>
+              </div>
+              <h3>Cold Email & SMS Marketing</h3>
+              <p>
+                We write and send personalized cold email and SMS campaigns that
+                get replies. Every campaign is carefully crafted — the list, the
+                copy, the timing, and the follow-up — to book real meetings with
+                real prospects.
+              </p>
+              <div class="service-features">
+                <span class="service-feature-tag">Email Copywriting</span>
+                <span class="service-feature-tag"
+                  >Domain Warm-Up & Deliverability</span
+                >
+                <span class="service-feature-tag">SMS Campaigns</span>
+                <span class="service-feature-tag"
+                  >A/B Testing & Optimization</span
+                >
+              </div>
+            </div>
+
+            <div
+              class="card service-detail-card reveal"
+              onclick="
+                window.location.href = 'services/whatsapp-marketing.html'
+              "
+            >
+              <div class="icon-lg"><i class="fa-brands fa-whatsapp"></i></div>
+              <h3>WhatsApp Marketing</h3>
+              <p>
+                With open rates above 90%, WhatsApp is one of the most powerful
+                marketing channels available. We set up and manage WhatsApp
+                campaigns, broadcast lists, and automated chat flows that feel
+                personal and drive real engagement.
+              </p>
+              <div class="service-features">
+                <span class="service-feature-tag">WhatsApp Business API</span>
+                <span class="service-feature-tag">Broadcast Campaigns</span>
+                <span class="service-feature-tag">Automated Chat Flows</span>
+                <span class="service-feature-tag">Engagement Tracking</span>
+              </div>
+            </div>
+
+            <div
+              class="card service-detail-card reveal reveal-delay-1"
+              onclick="window.location.href = 'services/linkedin-outreach.html'"
+            >
+              <div class="icon-lg"><i class="fa-brands fa-linkedin"></i></div>
+              <h3>LinkedIn Outreach</h3>
+              <p>
+                LinkedIn is where B2B decisions get made. We run targeted
+                outreach campaigns that reach decision-makers with the right
+                message at the right time — generating real conversations and
+                qualified opportunities for your business.
+              </p>
+              <div class="service-features">
+                <span class="service-feature-tag">Profile Optimization</span>
+                <span class="service-feature-tag">Targeted Prospecting</span>
+                <span class="service-feature-tag"
+                  >Personalized Message Sequences</span
+                >
+                <span class="service-feature-tag"
+                  >Sales Navigator Campaigns</span
+                >
+              </div>
+            </div>
+
+            <div
+              class="card service-detail-card reveal"
+              onclick="window.location.href = 'services/ai-automation.html'"
+            >
+              <div class="icon-lg"><i class="fa-solid fa-robot"></i></div>
+              <h3>AI Automation</h3>
+              <p>
+                We build smart automation workflows that take repetitive tasks
+                off your plate — lead sourcing, outreach sequences, follow-ups,
+                data entry, and reporting. Your team saves hours every week and
+                can focus on work that actually needs a human.
+              </p>
+              <div class="service-features">
+                <span class="service-feature-tag">Outreach Automation</span>
+                <span class="service-feature-tag"
+                  >AI-Powered Personalization</span
+                >
+                <span class="service-feature-tag"
+                  >Workflow & Zapier Automation</span
+                >
+                <span class="service-feature-tag"
+                  >Reporting & Dashboard Setup</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="background: var(--surface)">
+        <div class="container">
+          <div class="text-center reveal" style="margin-bottom: 3rem">
+            <div class="section-label">
+              <i class="fa-solid fa-diamond"></i> How We Work
+            </div>
+            <h2 class="section-title">
+              Our <span class="gradient">Process</span>
+            </h2>
+            <p class="section-desc mx-auto">
+              Simple, transparent, and focused on results.
+            </p>
+          </div>
+          <div class="service-process">
+            <div class="process-step reveal">
+              <div class="process-number">01</div>
+              <h4>Discovery Call</h4>
+              <p>
+                We learn about your business, goals, and what success looks like
+                for you
+              </p>
+            </div>
+            <div class="process-step reveal reveal-delay-1">
+              <div class="process-number">02</div>
+              <h4>Proposal & Plan</h4>
+              <p>
+                We send a clear proposal with scope, timeline, and pricing — no
+                hidden fees
+              </p>
+            </div>
+            <div class="process-step reveal reveal-delay-2">
+              <div class="process-number">03</div>
+              <h4>We Execute</h4>
+              <p>
+                Work begins with regular updates so you always know where things
+                stand
+              </p>
+            </div>
+            <div class="process-step reveal reveal-delay-3">
+              <div class="process-number">04</div>
+              <h4>Review & Launch</h4>
+              <p>
+                You review, we refine, and we launch — then support you after
+                go-live
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div class="glow-orb cta-glow"></div>
+        <div class="container">
+          <h2 class="reveal">
+            Not Sure Which Service <span class="gradient">You Need?</span>
+          </h2>
+          <p class="reveal reveal-delay-1">
+            Just tell us your goal and we'll recommend the right approach for
+            your business.
+          </p>
+          <div class="cta-buttons reveal reveal-delay-2">
+            <button class="btn btn-primary" onclick="navigateTo('contact')">
+              Talk to Us <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== PORTFOLIO PAGE ==================== -->
+    <div class="page" id="page-portfolio">
+      <section class="page-hero">
+        <div class="glow-orb" style="width: 600px; height: 600px"></div>
+        <div class="container" style="position: relative; z-index: 2">
+          <div class="section-label reveal">
+            <i class="fa-solid fa-diamond"></i> Our Work
+          </div>
+          <h1
+            class="section-title reveal reveal-delay-1"
+            style="max-width: 700px; margin: 0 auto"
+          >
+            Projects We've <span class="gradient">Delivered</span>
+          </h1>
+          <p
+            class="section-desc mx-auto reveal reveal-delay-2"
+            style="text-align: center"
+          >
+            Real work done for real clients. Click any project to see the full
+            case study.
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="filter-tabs reveal" id="portfolioFilters">
+            <button class="filter-tab active" data-filter="all">
+              All Projects
+            </button>
+            <button class="filter-tab" data-filter="web">Web Dev</button>
+            <button class="filter-tab" data-filter="design">Design</button>
+            <button class="filter-tab" data-filter="marketing">
+              Marketing & SEO
+            </button>
+            <button class="filter-tab" data-filter="outreach">Outreach</button>
+          </div>
+          <!-- <div class="portfolio-full-grid" id="portfolioGrid">
+            <div
+              class="portfolio-full-card reveal"
+              data-category="web"
+              onclick="window.location.href = 'projects/orbitdesk.html'"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80"
+                alt="OrbitDesk CRM"
+              />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Web Development</span>
+                <h3>OrbitDesk CRM</h3>
+                <p>
+                  Custom CRM for a Dubai logistics firm — delivered in 5 weeks
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="portfolio-full-card reveal reveal-delay-1"
+              data-category="design"
+              onclick="window.location.href = 'projects/brandforge.html'"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80"
+                alt="BrandForge"
+              />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Branding & Design</span>
+                <h3>BrandForge Identity</h3>
+                <p>Full brand identity for a UK consulting firm from scratch</p>
+              </div>
+            </div> 
+
+            <div
+              class="portfolio-full-card reveal reveal-delay-2"
+              data-category="marketing"
+              onclick="window.location.href = 'projects/clinicpro.html'"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&q=80"
+                alt="ClinicPro SEO"
+              />
+              <div class="portfolio-full-overlay">
+                <span class="tag">SEO</span>
+                <h3>ClinicPro SEO Campaign</h3>
+                <p>Page 4 to page 1 on Google in under 3 months</p>
+              </div>
+            </div>
+
+            <div
+              class="portfolio-full-card reveal"
+              data-category="web"
+              onclick="window.location.href = 'projects/freshcart.html'"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80"
+                alt="FreshCart Store"
+              />
+              <div class="portfolio-full-overlay">
+                <span class="tag">E-Commerce</span>
+                <h3>FreshCart Online Store</h3>
+                <p>Shopify store with custom theme — launched in 3 weeks</p>
+              </div>
+            </div>
+
+            <div
+              class="portfolio-full-card reveal reveal-delay-1"
+              data-category="outreach"
+              onclick="window.location.href = 'projects/softedge.html'"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=600&q=80"
+                alt="SoftEdge Outreach"
+              />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Cold Email Outreach</span>
+                <h3>SoftEdge Lead Campaign</h3>
+                <p>18 qualified sales calls booked in the first month</p>
+              </div>
+            </div>
+
+            <div
+              class="portfolio-full-card reveal reveal-delay-2"
+              data-category="design"
+              onclick="window.location.href = 'projects/vaultui.html'"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=600&q=80"
+                alt="VaultUI Design"
+              />
+              <div class="portfolio-full-overlay">
+                <span class="tag">UI/UX Design</span>
+                <h3>VaultUI Dashboard Design</h3>
+                <p>Figma UI/UX for a fintech web dashboard — 60+ screens</p>
+              </div>
+            </div>
+
+            <div
+              class="portfolio-full-card reveal"
+              data-category="marketing"
+              onclick="window.location.href = 'projects/growthpak.html'"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=600&q=80"
+                alt="GrowthPak SMM"
+              />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Social Media Marketing</span>
+                <h3>GrowthPak SMM Campaign</h3>
+                <p>3x follower growth and 2x engagement in 60 days</p>
+              </div>
+            </div>
+
+            <div
+              class="portfolio-full-card reveal reveal-delay-1"
+              data-category="outreach"
+              onclick="window.location.href = 'projects/nexareach.html'"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=600&q=80"
+                alt="NexaReach LinkedIn"
+              />
+              <div class="portfolio-full-overlay">
+                <span class="tag">LinkedIn Outreach</span>
+                <h3>NexaReach LinkedIn Campaign</h3>
+                <p>
+                  Connected with 150+ decision-makers — 12 partnerships secured
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="portfolio-full-card reveal reveal-delay-2"
+              data-category="web"
+              onclick="window.location.href = 'projects/lawdesk.html'"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&q=80"
+                alt="LawDesk Website"
+              />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Web Development</span>
+                <h3>LawDesk Firm Website</h3>
+                <p>
+                  Professional website for a UK law firm — SEO-optimised from
+                  day one
+                </p>
+              </div>
+            </div>
+          </div> -->
+          <div class="portfolio-full-grid" id="portfolioGrid">
+            <!-- Previous Projects (Keep if needed) -->
+            <div
+              class="portfolio-full-card reveal"
+              data-category="marketing"
+              onclick="window.location.href = 'projects/clayhandi.html'"
+            >
+              <img
+                src="images/clayhandilogo.webp"
+                alt="Clay Handi"
+                style="background-color: antiquewhite"
+              />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Marketing & SEO</span>
+                <h3>Clay Handi</h3>
+                <p>Overall digital marketing with SEO for restaurant brand</p>
+              </div>
+            </div>
+            <div
+              class="portfolio-full-card reveal reveal-delay-1"
+              data-category="marketing"
+              onclick="window.location.href = 'projects/remithome.html'"
+            >
+              <img src="images/remithomeslogo.png" alt="RemitHome" />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Lead Generation</span>
+                <h3>RemitHome</h3>
+                <p>
+                  Lead generation + overall marketing for remittance platform
+                </p>
+              </div>
+            </div>
+            <div
+              class="portfolio-full-card reveal reveal-delay-2"
+              data-category="marketing"
+              onclick="window.location.href = 'projects/wildwings.html'"
+            >
+              <img src="images/wildwings2.jpeg" alt="Wild Wings" />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Digital Marketing</span>
+                <h3>Wild Wings</h3>
+                <p>Overall marketing for food ordering platform (Arabic)</p>
+              </div>
+            </div>
+            <div
+              class="portfolio-full-card reveal"
+              data-category="web"
+              onclick="window.location.href = 'projects/burgerhub.html'"
+            >
+              <img src="images/burgerhublogo.jpg" alt="Burger Hub" />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Web Dev & Ops</span>
+                <h3>Burger Hub</h3>
+                <p>
+                  Web development + operation handling (Uber Eats, DoorDash)
+                </p>
+              </div>
+            </div>
+            <div
+              class="portfolio-full-card reveal reveal-delay-1"
+              data-category="marketing"
+              onclick="window.location.href = 'projects/newyorkerpizza.html'"
+            >
+              <img src="images/newyorkpizzalogo.webp" alt="New Yorker Pizza" />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Overall Marketing</span>
+                <h3>New Yorker Pizza</h3>
+                <p>Complete digital marketing for pizza brand</p>
+              </div>
+            </div>
+            <div
+              class="portfolio-full-card reveal reveal-delay-2"
+              data-category="outreach"
+              onclick="window.location.href = 'projects/riayatech.html'"
+            >
+              <img
+                src="images/riayatechlogo.png"
+                alt="Riyatech"
+                style="background-color: rgb(169, 173, 191)"
+              />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Lead Gen & Outreach</span>
+                <h3>Riyatech</h3>
+                <p>Lead generation + cold email outreach for tech company</p>
+              </div>
+            </div>
+            <div
+              class="portfolio-full-card reveal"
+              data-category="marketing"
+              onclick="window.location.href = 'projects/nannkabab.html'"
+            >
+              <img src="images/naankabablogo.png" alt="Nann Kabab Vietnam" />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Overall Marketing</span>
+                <h3>Nann Kabab Vietnam</h3>
+                <p>Complete marketing for restaurant brand in Vietnam</p>
+              </div>
+            </div>
+            <div
+              class="portfolio-full-card reveal"
+              data-category="outreach"
+              onclick="window.location.href = 'projects/remotestations.html'"
+            >
+              <img src="/images/Logo2.svg" alt="Remote Stations" />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Lead Gen & Outreach</span>
+                <h3>Remote Stations</h3>
+                <p>
+                  Lead generation + cold email outreach for B2B remote hiring
+                  platform
+                </p>
+              </div>
+            </div>
+            <div
+              class="portfolio-full-card reveal reveal-delay-2"
+              data-category="marketing"
+              onclick="window.location.href = 'projects/reddoor.html'"
+            >
+              <img src="/images/reddoorlogo.jpg" alt="Red Door" />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Digital Marketing</span>
+                <h3>That Place With The Red Door</h3>
+                <p>Complete digital marketing for coffee shop & restaurant</p>
+              </div>
+            </div>
+            <div
+              class="portfolio-full-card reveal reveal-delay-1"
+              data-category="marketing"
+              onclick="window.location.href = 'projects/koylagrill.html'"
+            >
+              <img src="/images/koryagrilllogo.jpg" alt="Koyla Grill" />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Digital Marketing</span>
+                <h3>Koyla Grill</h3>
+                <p>Complete digital marketing for BBQ restaurant</p>
+              </div>
+            </div>
+            <div
+              class="portfolio-full-card reveal"
+              data-category="marketing"
+              onclick="window.location.href = 'projects/fatmoes.html'"
+            >
+              <img src="images/fatmoeslogo.jpg" alt="Fat Moe's" />
+              <div class="portfolio-full-overlay">
+                <span class="tag">Digital Marketing</span>
+                <h3>Fat Moe's</h3>
+                <p>Complete digital marketing for craft burger restaurant</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== CONTACT PAGE ==================== -->
+    <div class="page" id="page-contact">
+      <section class="page-hero">
+        <div class="glow-orb" style="width: 600px; height: 600px"></div>
+        <div class="container" style="position: relative; z-index: 2">
+          <div class="section-label reveal">
+            <i class="fa-solid fa-diamond"></i> Contact
+          </div>
+          <h1
+            class="section-title reveal reveal-delay-1"
+            style="max-width: 700px; margin: 0 auto"
+          >
+            Let's Talk About <span class="gradient">Your Project</span>
+          </h1>
+          <p
+            class="section-desc mx-auto reveal reveal-delay-2"
+            style="text-align: center"
+          >
+            Fill in the form and we'll get back to you within 24 hours with a
+            clear plan.
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="contact-grid">
+            <div>
+              <h3
+                style="
+                  font-size: 1.25rem;
+                  font-weight: 600;
+                  margin-bottom: 0.5rem;
+                "
+                class="reveal"
+              >
+                Get in Touch
+              </h3>
+              <p
+                style="
+                  font-size: 0.9rem;
+                  color: var(--text-tertiary);
+                  margin-bottom: 2rem;
+                "
+                class="reveal reveal-delay-1"
+              >
+                We're a real team — you'll hear back from a real person, not an
+                automated reply.
+              </p>
+              <div class="contact-info-cards">
+                <div class="card contact-info-card reveal reveal-delay-1">
+                  <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                  <div>
+                    <h4>Email</h4>
+                    <p>hello@delvoxe.com<br />support@delvoxe.com</p>
+                  </div>
+                </div>
+                <div class="card contact-info-card reveal reveal-delay-2">
+                  <div class="icon"><i class="fa-brands fa-whatsapp"></i></div>
+                  <div>
+                    <h4>WhatsApp</h4>
+                    <p>+92 300 0000000<br />Available Mon–Sat, 10am–8pm PKT</p>
+                  </div>
+                </div>
+                <div class="card contact-info-card reveal reveal-delay-3">
+                  <div class="icon">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </div>
+                  <div>
+                    <h4>LinkedIn</h4>
+                    <p>linkedin.com/company/delvoxe<br />DM us directly</p>
+                  </div>
+                </div>
+              </div>
+              <div class="contact-social reveal reveal-delay-4">
+                <a href="#" aria-label="LinkedIn"
+                  ><i class="fa-brands fa-linkedin-in"></i
+                ></a>
+                <a href="#" aria-label="Twitter"
+                  ><i class="fa-brands fa-x-twitter"></i
+                ></a>
+                <a href="#" aria-label="WhatsApp"
+                  ><i class="fa-brands fa-whatsapp"></i
+                ></a>
+                <a href="#" aria-label="Instagram"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+              </div>
+            </div>
+            <div class="contact-form reveal" id="contactFormWrap">
+              <form id="contactForm">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      placeholder="Your name"
+                      required
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      placeholder="your@email.com"
+                      required
+                    />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="phone">WhatsApp / Phone</label>
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      placeholder="+92 300 0000000"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="service">Service Needed</label>
+                    <select id="service" name="service">
+                      <option value="">Select a service</option>
+                      <option>Web Development</option>
+                      <option>UI/UX Design</option>
+                      <option>Graphic Design & Branding</option>
+                      <option>SEO Optimization</option>
+                      <option>Digital Marketing & SMM</option>
+                      <option>GTM Strategy</option>
+                      <option>Lead Generation</option>
+                      <option>Cold Email & SMS Outreach</option>
+                      <option>WhatsApp Marketing</option>
+                      <option>LinkedIn Outreach</option>
+                      <option>AI Automation</option>
+                      <option>Not sure — need advice</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="budget">Budget Range</label>
+                  <select id="budget" name="budget">
+                    <option value="">Select a range</option>
+                    <option>Under $500</option>
+                    <option>$500 — $1,500</option>
+                    <option>$1,500 — $5,000</option>
+                    <option>$5,000 — $15,000</option>
+                    <option>$15,000+</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="message">Tell Us About Your Project *</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    placeholder="What do you need help with? What's your goal? Any deadline?"
+                    required
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="btn btn-primary"
+                  style="width: 100%; justify-content: center"
+                >
+                  Send Message <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </form>
+              <div class="form-success" id="formSuccess">
+                <i class="fa-solid fa-circle-check"></i>
+                <h3>Message Received!</h3>
+                <p>
+                  Thank you for reaching out. We'll review your project and get
+                  back to you within 24 hours.
+                </p>
+                <button
+                  class="btn btn-outline btn-sm"
+                  style="margin-top: 1.5rem"
+                  onclick="resetForm()"
+                >
+                  Send Another Message
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== PRIVACY PAGE ==================== -->
+    <div class="page" id="page-privacy">
+      <section class="page-hero">
+        <div class="glow-orb" style="width: 600px; height: 600px"></div>
+        <div class="container" style="position: relative; z-index: 2">
+          <div class="section-label reveal">
+            <i class="fa-solid fa-diamond"></i> Legal
+          </div>
+          <h1
+            class="section-title reveal reveal-delay-1"
+            style="max-width: 700px; margin: 0 auto"
+          >
+            Privacy Policy & <span class="gradient">Terms of Service</span>
+          </h1>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="legal-content reveal">
+            <p style="color: var(--text-tertiary); font-size: 0.8rem">
+              Last updated: February 1, 2025
+            </p>
+            <h2>Privacy Policy</h2>
+            <h3>1. Information We Collect</h3>
+            <p>
+              We collect information you provide directly to us — including your
+              name, email address, phone number, and project details — when you
+              fill out our contact form or engage our services.
+            </p>
+            <p>
+              We also automatically collect basic visitor data including IP
+              address, browser type, and pages visited through standard
+              analytics tools.
+            </p>
+            <h3>2. How We Use Your Information</h3>
+            <ul>
+              <li>To respond to your enquiries and discuss your project</li>
+              <li>To deliver and manage our services</li>
+              <li>To send relevant updates (only with your consent)</li>
+              <li>To improve our website and service quality</li>
+            </ul>
+            <h3>3. Data Sharing</h3>
+            <p>
+              We do not sell or rent your personal information to third parties.
+              We may use trusted tools (e.g. email platforms, analytics) that
+              process data on our behalf under strict confidentiality.
+            </p>
+            <h3>4. Data Security</h3>
+            <p>
+              We take reasonable steps to protect your data using standard
+              security practices. No online transmission is 100% secure, but we
+              do everything we can to keep your information safe.
+            </p>
+            <h3>5. Your Rights</h3>
+            <p>
+              You can request to access, update, or delete your personal data at
+              any time by emailing us at hello@delvoxe.com.
+            </p>
+            <h2 style="margin-top: 4rem">Terms of Service</h2>
+            <h3>1. Acceptance</h3>
+            <p>
+              By using the DelVoxe website or engaging our services, you agree
+              to these terms. If you don't agree, please don't use our services.
+            </p>
+            <h3>2. Our Services</h3>
+            <p>
+              DelVoxe provides digital services including web development,
+              design, SEO, digital marketing, outreach, and AI automation.
+              Specific scope and deliverables are agreed upon before each
+              project begins.
+            </p>
+            <h3>3. Intellectual Property</h3>
+            <p>
+              Upon full payment, all project deliverables and rights are
+              transferred to you as the client, unless otherwise agreed in
+              writing.
+            </p>
+            <h3>4. Client Responsibilities</h3>
+            <p>
+              Clients are responsible for providing accurate information, timely
+              feedback, and any assets needed to complete the project. Delays
+              caused by the client may affect delivery timelines.
+            </p>
+            <h3>5. Liability</h3>
+            <p>
+              DelVoxe is not liable for indirect or consequential damages. Our
+              liability is limited to the amount you paid for the specific
+              service.
+            </p>
+            <h3>6. Contact</h3>
+            <p>
+              Questions? Email us at
+              <strong style="color: var(--blue)">hello@delvoxe.com</strong>
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="mainFooter">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="nav-logo">Del<span>Voxe</span></div>
+            <p>
+              A full-service digital agency helping businesses design, build,
+              and grow their online presence. Real work. Real results.
+            </p>
+            <div class="contact-social">
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="#" aria-label="Twitter"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a href="#" aria-label="WhatsApp"
+                ><i class="fa-brands fa-whatsapp"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <a
+              href="#"
+              onclick="
+                navigateTo('services');
+                return false;
+              "
+              >Web Development</a
+            >
+            <a
+              href="#"
+              onclick="
+                navigateTo('services');
+                return false;
+              "
+              >UI/UX & Graphic Design</a
+            >
+            <a
+              href="#"
+              onclick="
+                navigateTo('services');
+                return false;
+              "
+              >SEO & Digital Marketing</a
+            >
+            <a
+              href="#"
+              onclick="
+                navigateTo('services');
+                return false;
+              "
+              >Outreach & Lead Gen</a
+            >
+            <a
+              href="#"
+              onclick="
+                navigateTo('services');
+                return false;
+              "
+              >AI Automation</a
+            >
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a
+              href="#"
+              onclick="
+                navigateTo('about');
+                return false;
+              "
+              >About Us</a
+            >
+            <a
+              href="#"
+              onclick="
+                navigateTo('portfolio');
+                return false;
+              "
+              >Portfolio</a
+            >
+            <a
+              href="#"
+              onclick="
+                navigateTo('contact');
+                return false;
+              "
+              >Contact</a
+            >
+          </div>
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <a
+              href="#"
+              onclick="
+                navigateTo('privacy');
+                return false;
+              "
+              >Privacy Policy</a
+            >
+            <a
+              href="#"
+              onclick="
+                navigateTo('privacy');
+                return false;
+              "
+              >Terms of Service</a
+            >
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 DelVoxe. All rights reserved.</p>
+          <div class="footer-bottom-links">
+            <a
+              href="#"
+              onclick="
+                navigateTo('privacy');
+                return false;
+              "
+              >Privacy</a
+            >
+            <a
+              href="#"
+              onclick="
+                navigateTo('privacy');
+                return false;
+              "
+              >Terms</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fa-solid fa-chevron-up"></i>
+    </button>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RemitHome | DelVoxe Case Study</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Poppins", sans-serif;
+        background: #07070f;
+        color: #fff;
+        line-height: 1.6;
+      }
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      .back-home {
+        position: fixed;
+        bottom: 24px;
+        left: 24px;
+        z-index: 100;
+        width: 48px;
+        height: 48px;
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        transition: 0.3s;
+        box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+      }
+      .back-home:hover {
+        transform: translateY(-3px);
+      }
+
+      .hero {
+        text-align: center;
+        padding: 100px 0 50px;
+        background: radial-gradient(
+          ellipse at 50% 0%,
+          rgba(59, 130, 246, 0.08),
+          transparent
+        );
+      }
+      .badge {
+        display: inline-block;
+        padding: 6px 14px;
+        background: rgba(59, 130, 246, 0.15);
+        border-radius: 50px;
+        font-size: 12px;
+        color: #3b82f6;
+        margin-bottom: 20px;
+      }
+      .hero h1 {
+        font-size: 52px;
+        font-weight: 700;
+        margin-bottom: 16px;
+      }
+      .gradient {
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .hero p {
+        font-size: 18px;
+        color: #94a3b8;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .main-content {
+        padding: 60px 0 80px;
+      }
+
+      .two-columns {
+        display: flex;
+        gap: 48px;
+        align-items: stretch;
+      }
+      .left-col {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+      .right-col {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* Logo Card - NO extra padding, logo perfectly fit */
+      .logo-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        border-radius: 24px;
+        padding: 20px;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .logo-wrapper {
+        background: rgb(0, 0, 0);
+        padding: 15px;
+        border-radius: 16px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        max-width: 250px;
+        margin: 0 auto;
+      }
+      .logo-wrapper img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      /* Country Card */
+      .country-card {
+        margin-top: 24px;
+        padding: 18px 20px;
+        background: rgba(255, 255, 255, 0.02);
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.04);
+      }
+      .country-card p {
+        font-size: 13px;
+        color: #94a3b8;
+        line-height: 1.7;
+      }
+      .country-card strong {
+        color: #3b82f6;
+      }
+      .country-card i {
+        margin-right: 8px;
+        color: #3b82f6;
+      }
+
+      .stats-row {
+        display: flex;
+        gap: 20px;
+        margin-bottom: 32px;
+        flex-wrap: wrap;
+      }
+      .stat-card {
+        flex: 1;
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        border-radius: 20px;
+        padding: 20px;
+        text-align: center;
+      }
+      .stat-card h3 {
+        font-size: 32px;
+        font-weight: 700;
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-bottom: 8px;
+      }
+      .stat-card p {
+        font-size: 13px;
+        color: #64748b;
+      }
+
+      .section-header {
+        font-size: 20px;
+        font-weight: 600;
+        margin: 24px 0 16px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .section-header i {
+        color: #3b82f6;
+        font-size: 20px;
+      }
+      .description {
+        color: #94a3b8;
+        line-height: 1.7;
+        margin-bottom: 20px;
+      }
+
+      .custom-list {
+        list-style: none;
+        margin-bottom: 24px;
+      }
+      .custom-list li {
+        color: #94a3b8;
+        margin-bottom: 12px;
+        padding-left: 24px;
+        position: relative;
+      }
+      .custom-list li:before {
+        content: "▹";
+        position: absolute;
+        left: 0;
+        color: #3b82f6;
+      }
+
+      .service-badges {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 24px 0;
+      }
+      .service-badge {
+        padding: 6px 16px;
+        background: rgba(59, 130, 246, 0.1);
+        border: 1px solid rgba(59, 130, 246, 0.2);
+        border-radius: 50px;
+        font-size: 12px;
+        color: #3b82f6;
+      }
+
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 14px 32px;
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        border-radius: 14px;
+        text-decoration: none;
+        color: white;
+        font-weight: 600;
+        transition: 0.3s;
+        margin-top: 16px;
+        width: fit-content;
+      }
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(59, 130, 246, 0.3);
+      }
+
+      .footer {
+        text-align: center;
+        padding: 30px 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+        margin-top: 20px;
+      }
+      .footer p {
+        font-size: 12px;
+        color: #64748b;
+      }
+
+      @media (max-width: 900px) {
+        .two-columns {
+          flex-direction: column;
+        }
+        .hero h1 {
+          font-size: 38px;
+        }
+      }
+      @media (max-width: 500px) {
+        .stats-row {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a href="../index.html" class="back-home"
+      ><i class="fas fa-arrow-left"></i
+    ></a>
+
+    <div class="hero">
+      <div class="container">
+        <div class="badge">Case Study</div>
+        <h1><span class="gradient">RemitHome</span></h1>
+        <p>
+          Lead generation + overall marketing for global remittance platform
+          serving 12+ countries
+        </p>
+      </div>
+    </div>
+
+    <div class="main-content">
+      <div class="container">
+        <div class="two-columns">
+          <!-- LEFT COLUMN - Logo (Perfectly Fit) & Countries -->
+          <div class="left-col">
+            <div class="logo-card">
+              <div class="logo-wrapper">
+                <img
+                  src="../images/remithomeslogo.png"
+                  alt="RemitHome Logo"
+                  style="background-color: #07070f"
+                  onerror="
+                    this.src = 'https://placehold.co/250x80?text=RemitHome'
+                  "
+                />
+              </div>
+            </div>
+            <div class="country-card">
+              <p>
+                <i class="fas fa-globe"></i>
+                <strong>Supported Countries:</strong> Pakistan, India,
+                Bangladesh, UAE, Ghana, Kenya, Nigeria, Uganda, Nepal, Sri
+                Lanka, Cameroon, Ivory Coast, Benin
+              </p>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN - Content -->
+          <div class="right-col">
+            <div class="stats-row">
+              <div class="stat-card">
+                <h3>12+</h3>
+                <p>Countries</p>
+              </div>
+              <div class="stat-card">
+                <h3>90%+</h3>
+                <p>Fast Transfers</p>
+              </div>
+              <div class="stat-card">
+                <h3>24/7</h3>
+                <p>Support</p>
+              </div>
+            </div>
+
+            <div class="section-header">
+              <i class="fas fa-bullseye"></i> The Challenge
+            </div>
+            <p class="description">
+              RemitHome needed to scale customer acquisition across 12+
+              countries. Despite offering competitive exchange rates and fast
+              transfers, they struggled with brand awareness and qualified lead
+              generation in key markets.
+            </p>
+
+            <div class="section-header">
+              <i class="fas fa-rocket"></i> What We Did
+            </div>
+            <ul class="custom-list">
+              <li>
+                Multi-channel lead generation campaigns (Google, Facebook,
+                LinkedIn)
+              </li>
+              <li>
+                Country-specific marketing strategies for Pakistan, India,
+                Bangladesh, UAE
+              </li>
+              <li>Cold email outreach to potential high-volume remitters</li>
+              <li>
+                Referral program optimization to boost word-of-mouth growth
+              </li>
+              <li>
+                Content marketing focused on "best exchange rates" and "fast
+                transfers"
+              </li>
+            </ul>
+
+            <div class="section-header">
+              <i class="fas fa-chart-line"></i> Key Results
+            </div>
+            <ul class="custom-list">
+              <li>
+                ✅ <strong>150% increase</strong> in qualified lead volume
+                within 3 months
+              </li>
+              <li>
+                ✅ <strong>35% conversion rate</strong> from lead to first
+                transfer
+              </li>
+              <li>✅ Expanded brand presence across 12+ countries</li>
+              <li>
+                ✅ <strong>40% reduction</strong> in customer acquisition cost
+                (CAC)
+              </li>
+              <li>
+                ✅ Referral program generated
+                <strong>25% of new signups</strong>
+              </li>
+            </ul>
+
+            <div class="service-badges">
+              <span class="service-badge">Lead Generation</span>
+              <span class="service-badge">Cold Email Outreach</span>
+              <span class="service-badge">Digital Marketing</span>
+              <span class="service-badge">PPC Advertising</span>
+              <span class="service-badge">Content Marketing</span>
+            </div>
+
+            <a
+              href="https://remithome.net/en/"
+              target="_blank"
+              class="btn-primary"
+              >Visit Website <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="container">
+        <p>&copy; 2025 DelVoxe. All rights reserved.</p>
+      </div>
+    </div>
+  </body>
+</html>

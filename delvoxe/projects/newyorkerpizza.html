@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Yorker Pizza | DelVoxe</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Poppins", sans-serif;
+        background: #07070f;
+        color: #fff;
+      }
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      .back-home {
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        color: white;
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+      }
+      .hero {
+        text-align: center;
+        padding: 100px 0 50px;
+        background: radial-gradient(
+          ellipse at top,
+          rgba(59, 130, 246, 0.1),
+          transparent
+        );
+      }
+      .hero h1 {
+        font-size: 48px;
+      }
+      .gradient {
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .section {
+        padding: 60px 0;
+      }
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+      }
+      .logo-box {
+        background: rgb(0, 0, 0);
+        padding: 30px;
+        border-radius: 16px;
+        text-align: center;
+      }
+      .logo-box img {
+        max-width: 200px;
+        width: 100%;
+      }
+      .stats {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-bottom: 30px;
+      }
+      .stat {
+        background: rgba(255, 255, 255, 0.03);
+        padding: 15px 25px;
+        border-radius: 16px;
+        text-align: center;
+      }
+      .stat h3 {
+        font-size: 28px;
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      ul {
+        margin-left: 20px;
+        color: #94a3b8;
+        line-height: 1.8;
+      }
+      .badge {
+        display: inline-block;
+        padding: 6px 14px;
+        background: rgba(59, 130, 246, 0.1);
+        border-radius: 50px;
+        font-size: 12px;
+        margin: 5px;
+        color: #3b82f6;
+      }
+      .btn {
+        display: inline-block;
+        padding: 12px 28px;
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        color: white;
+        text-decoration: none;
+        border-radius: 12px;
+        margin-top: 20px;
+      }
+      .footer {
+        text-align: center;
+        padding: 30px 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+        margin-top: 40px;
+        color: #64748b;
+        font-size: 12px;
+      }
+      @media (max-width: 768px) {
+        .grid-2 {
+          grid-template-columns: 1fr;
+        }
+        .hero h1 {
+          font-size: 32px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a href="../index.html" class="back-home"
+      ><i class="fas fa-arrow-left"></i
+    ></a>
+    <div class="hero">
+      <div class="container">
+        <div
+          style="
+            display: inline-block;
+            padding: 5px 12px;
+            background: rgba(59, 130, 246, 0.1);
+            border-radius: 50px;
+            font-size: 12px;
+            margin-bottom: 20px;
+          "
+        >
+          Case Study
+        </div>
+        <h1>New Yorker <span class="gradient">Pizza</span></h1>
+        <p>Complete digital marketing for a popular pizza brand</p>
+      </div>
+    </div>
+    <div class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div>
+            <div class="logo-box">
+              <img
+                src="../images/newyorkpizzalogo.webp"
+                alt="New Yorker Pizza Logo"
+                onerror="
+                  this.src = 'https://placehold.co/200x80?text=New+Yorker+Pizza'
+                "
+              />
+            </div>
+          </div>
+          <div>
+            <div class="stats">
+              <div class="stat">
+                <h3>180%</h3>
+                <p>Online Orders ↑</p>
+              </div>
+              <div class="stat">
+                <h3>#1</h3>
+                <p>Local Rankings</p>
+              </div>
+            </div>
+            <h3>📌 The Challenge</h3>
+            <p style="color: #94a3b8">
+              New Yorker Pizza had strong brand recognition but wasn't showing
+              up for local pizza searches.
+            </p>
+            <h3>🚀 What We Did</h3>
+            <ul>
+              <li>Comprehensive local SEO strategy (50+ keywords)</li>
+              <li>Daily social media management</li>
+              <li>Google Ads campaigns targeting pizza keywords</li>
+              <li>Email marketing to existing customers</li>
+            </ul>
+            <h3>📈 Results</h3>
+            <ul>
+              <li>✅ 180% increase in online orders</li>
+              <li>✅ 45% growth in social media followers</li>
+              <li>✅ #1 ranking for "pizza near me"</li>
+              <li>✅ 3x return on ad spend</li>
+            </ul>
+            <div>
+              <span class="badge">SEO</span
+              ><span class="badge">Social Media Marketing</span
+              ><span class="badge">Google Ads</span>
+            </div>
+            <a href="https://newyorkerpizza.com.pk" target="_blank" class="btn"
+              >Visit Website <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <div class="container">
+        <p>&copy; 2025 DelVoxe. All rights reserved.</p>
+      </div>
+    </div>
+  </body>
+</html>
